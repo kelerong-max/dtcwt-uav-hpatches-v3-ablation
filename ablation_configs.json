@@ -1,0 +1,6 @@
+[
+  {"name": "baseline", "desc_weight": 0.2, "geom_weight": 0.25, "conf_weight": 0.1},
+  {"name": "descriptor_focus", "desc_weight": 0.4, "geom_weight": 0.25, "conf_weight": 0.1},
+  {"name": "geometry_focus", "desc_weight": 0.2, "geom_weight": 0.5, "conf_weight": 0.1},
+  {"name": "confidence_focus", "desc_weight": 0.2, "geom_weight": 0.25, "conf_weight": 0.2}
+]
